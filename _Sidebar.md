@@ -1,5 +1,7 @@
-#### Downloads
+### Downloads
 
-[Debian/Ubuntu Package AMD64 [.deb]](http://aol.com)
+## AMD64
 
-[Redhat Package AMD64 [.rpm]](http://aol.com)
+[Debian/Ubuntu Package [.deb]](http://aol.com)
+
+[Redhat Package [.rpm]](http://aol.com)
