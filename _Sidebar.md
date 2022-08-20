@@ -1,5 +1,5 @@
 #### Downloads
 
-[Debian Package [.deb] (x86)](http://aol.com)
+[Debian Package AMD64 [.deb](http://aol.com)
 
-[Redhat Package [.rpm] (x86)](http://aol.com)
+[Redhat Package AMD64 [.rpm]](http://aol.com)
