@@ -1,4 +1,4 @@
-## Downloads
+## Linux Downloads
 
 ### AMD64
 
