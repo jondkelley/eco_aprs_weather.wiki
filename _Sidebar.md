@@ -1,4 +1,5 @@
 #### Downloads
 
-[Debian Package [.deb]](http://aol.com)
-[Redhat Package [.rpm]](http://aol.com)
+[Debian Package [.deb] (x86)](http://aol.com)
+
+[Redhat Package [.rpm] (x86)](http://aol.com)
