@@ -1,1 +1,1 @@
-Lorum ipsum
+Here's how to get he Eco APRS Weather project going.
