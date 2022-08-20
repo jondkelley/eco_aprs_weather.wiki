@@ -1,6 +1,6 @@
-### Downloads
+## Downloads
 
-## AMD64
+### AMD64
 
 [Debian/Ubuntu Package [.deb]](http://aol.com)
 
